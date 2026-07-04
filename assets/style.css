@@ -1,0 +1,68 @@
+/* MAIN APP */
+.stApp {
+    background-color: #121212;
+    color: white;
+}
+
+/* SIDEBAR */
+section[data-testid="stSidebar"] {
+    background-color: #000000;
+    border-right: 1px solid #282828;
+}
+
+/* TITLES */
+h1, h2, h3 {
+    color: white;
+    font-weight: 700;
+}
+
+/* METRICS */
+[data-testid="metric-container"] {
+    background-color: #181818;
+    border-radius: 15px;
+    padding: 15px;
+    border: 1px solid #282828;
+}
+
+/* BUTTONS */
+.stButton > button {
+    background-color: #5b1aff;
+    color: white;
+    border-radius: 30px;
+    border: none;
+    padding: 10px 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.stButton > button:hover {
+    background-color: #7f2aff;
+    transform: scale(1.03);
+}
+
+/* INPUTS */
+.stNumberInput input {
+    background-color: #181818;
+    color: white;
+}
+
+/* DATAFRAME */
+[data-testid="stDataFrame"] {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/* INFO BOX */
+.stAlert {
+    border-radius: 15px;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4613a4;
+    border-radius: 10px;
+}
